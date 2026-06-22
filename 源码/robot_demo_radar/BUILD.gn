@@ -1,0 +1,25 @@
+# 定义一个静态库目标 "robot_demo_radar"
+static_library("robot_demo_radar") {
+  
+  # 列出要编译的源文件，这些文件将被编译成静态库
+  sources = [
+    "robot_control.c",
+    "robot_hcsr04.c",
+    "robot_l9110s.c",
+    "robot_sg90.c",
+    "ssd1306_test.c",
+  ]
+  
+  # 指定包含的头文件目录，这些目录在编译时用于查找头文件
+  include_dirs = [
+    "./ssd1306",                        
+    "//utils/native/lite/include",      
+    "//kernel/liteos_m/kal",            
+    "//base/iothardware/peripheral/interfaces/inner_api", 
+  ]
+  
+  # 定义该静态库的依赖项
+  deps = [ 
+    "ssd1306:oled_ssd1306",
+  ]
+}

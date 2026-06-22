@@ -1,0 +1,31 @@
+# Build outputs
+build/
+out/
+*.o
+*.elf
+*.map
+*.hex
+*.bin
+
+# Large local toolchains and installers
+/交叉编译/
+/工具/*.exe
+
+# Archive packages. Keep download links or release assets instead.
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+tmp/
+temp/
